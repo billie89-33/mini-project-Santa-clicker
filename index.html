@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookie Clicker</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="/css.css" />
+  </head>
+
+  <body
+    class="bg-amber-50 flex flex-row items-center justify-center h-screen select-none" >
+    <div class="flex flex-col items-center justify-center w-1/6 h-screen  border-r-4 border-indigo-500">
+
+    </div>
+    <div
+      class="flex flex-col items-center justify-center w-2/6 h-screen  border-r-4 border-indigo-500">
+      <button class="flex h-1/4 w-full" id="display-fireplace">ซื้อเตาผิง (50)</button>
+      <button class="flex h-1/4 w-full" id="display-ChristmasTree">ซื้อต้นคริสต์มาส (500)</button>
+      <button class="flex h-1/4 w-full" id="display-Table">ซื้อโต๊ะอาหาร (2000)</button>
+      <button class="flex h-1/4 w-full" id="display-Factory">ซื้อโรงงาน (10000)</button>
+    </div>
+
+
+    <div
+      id="game-container"
+      class="relative flex flex-col items-center justify-center gap-10 w-2/6 h-screen border-r-4 border-indigo-500 overflow-hidden"
+    >
+      <img
+        src="/src/bg/christmas-background-template-design-b619ac407729d547d9f7be28cb6bf5b4_screen.jpg"
+        class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none"
+      />
+
+      <div class="relative z-10 text-center">
+        <h1 class="text-4xl font-bold text-amber-800 mb-2">Cookie Clicker</h1>
+
+        <!---------เพิ่ม score เมื่อคลิก----------->
+        <p class="text-2xl">
+          Score:
+          <span id="score-autotext" class="font-bold text-orange-600">0</span>
+        </p>
+        <p class="text-sm mb-8">
+          Score per sec:
+          <span id="auto-rate-text" class="font-bold text-orange-600">0</span>
+        </p>
+      </div>
+
+      <div class="relative z-10 text-center h-1/2 select-none">
+        <img
+          id="cookie-btn"
+          src="/src/santa/santa-claus (5).png"
+          alt="Cookie"
+          class="w-80 cursor-pointer hover:drop-shadow-2xl h-80 transition-all duration-300"
+          draggable="false"
+        />
+      </div>
+    </div>
+
+
+
+
+    <div class="flex flex-col gap-1 items-center justify-center w-1/6 h-screen">
+      <button
+        onclick="buyfireplace()"
+        class="border-4 border-indigo-600 w-full h-1/10object-cover"
+      >
+        <img
+          class="object-cover"
+          src="/src/bg/39b94e67b72156a364c7271805b25098.gif"
+          alt=""
+        />ซื้อ Auto Click (50 คะแนน)
+      </button>
+      <button onclick="buyChristmasTree()" class="border-4 border-indigo-600 w-full h-1/10">
+        <img src="" alt="" class="" />
+      </button>
+      <button onclick="buyTable()" class="border-4 border-indigo-600 w-full h-1/10">
+        <img src="" alt="" class="" />
+      </button>
+      <button onclick="buyFactory()" class="border-4 border-indigo-600 w-full h-1/10">
+        <img src="" alt="" class="" />
+      </button>
+    </div>
+
+    <script src="/cookie.js"></script>
+  </body>
+</html>
